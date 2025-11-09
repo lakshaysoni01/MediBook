@@ -1,0 +1,60 @@
+<!doctype html>
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Home — MediBook</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+<div class="container row between center">
+<div class="brand">Medi<span>Book</span></div>
+<nav class="nav">
+<a href="home.html">Home</a>
+<a href="user-dashboard.html" id="dashLink">Dashboard</a>
+<button id="logoutBtn" class="btn ghost">Logout</button>
+</nav>
+</div>
+</header>
+
+
+<main class="container page">
+<section class="hero card">
+<h1>Find the best doctors near you</h1>
+<p>Book appointments easily and keep track from your dashboard.</p>
+</section>
+
+
+<section>
+<h2 class="section-title">Available Doctors</h2>
+<div class="carousel" id="doctorCarousel">
+<!-- cards inserted by JS -->
+</div>
+</section>
+</main>
+
+
+<!-- booking modal -->
+<div class="modal" id="bookModal" aria-hidden="true">
+<div class="modal-content card">
+<button class="close" id="closeModal">×</button>
+<h3 id="modalDocName">Book Appointment</h3>
+<label>Date
+<input type="date" id="appointDate">
+</label>
+<label>Time
+<input type="time" id="appointTime">
+</label>
+<label>Reason
+<input type="text" id="appointReason" placeholder="Reason for visit">
+</label>
+<div class="row">
+<button class="btn" id="confirmBook">Confirm</button>
+<button class="btn secondary" id="cancelBook">Cancel</button>
+</div>
+</div>
+</div>
+
+
+<script src="script.js"></script>
+</body>
+</html>

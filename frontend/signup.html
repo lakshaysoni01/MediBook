@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Signup — Doctor Appointment</title>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<main class="auth-page">
+<div class="card auth-card">
+<h1 class="brand">Medi<span>Book</span></h1>
+<h2>Sign Up</h2>
+<form id="signupForm" class="form">
+<label>Full Name
+<input type="text" id="signupName" placeholder="Your name">
+</label>
+<label>Contact Number
+<input type="text" id="signupContact" placeholder="10-digit phone">
+</label>
+<label>Email
+<input type="email" id="signupEmail" placeholder="you@mail.com">
+</label>
+<label>Password
+<input type="password" id="signupPass" placeholder="choose a password">
+</label>
+<label>Role
+<select id="signupRole">
+<option value="user">User</option>
+<option value="doctor">Doctor</option>
+</select>
+</label>
+
+
+<div class="otp-row">
+<input type="text" id="otpInput" placeholder="Enter OTP" maxlength="6">
+<button type="button" id="sendOtpBtn" class="btn small">Send OTP</button>
+<button type="button" id="verifyOtpBtn" class="btn small secondary">Verify OTP</button>
+</div>
+
+
+<div class="row between center">
+<button id="signupBtn" class="btn" type="button">Sign up</button>
+<a href="index.html" class="link">Already have account? Login</a>
+</div>
+</form>
+<small class="muted">OTP is simulated — it will be shown in an alert for demo.</small>
+</div>
+</main>
+
+
+<script src="script.js"></script>
+</body>
+</html>
